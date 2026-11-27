@@ -1,0 +1,147 @@
+{
+  "split": "validation",
+  "n": 120,
+  "metric": "All three official grading instances",
+  "configurations": {
+    "full": {
+      "correct": 116,
+      "accuracy": 96.66666666666667,
+      "mean_tool_calls": 4.058333333333334,
+      "full_only": 0,
+      "variant_only": 0
+    },
+    "no-context": {
+      "correct": 112,
+      "accuracy": 93.33333333333333,
+      "mean_tool_calls": 4.025,
+      "full_only": 4,
+      "variant_only": 0
+    },
+    "no-structure": {
+      "correct": 115,
+      "accuracy": 95.83333333333333,
+      "mean_tool_calls": 4.041666666666667,
+      "full_only": 1,
+      "variant_only": 0
+    },
+    "no-measures": {
+      "correct": 113,
+      "accuracy": 94.16666666666667,
+      "mean_tool_calls": 4.058333333333334,
+      "full_only": 3,
+      "variant_only": 0
+    },
+    "no-grain": {
+      "correct": 115,
+      "accuracy": 95.83333333333333,
+      "mean_tool_calls": 4.058333333333334,
+      "full_only": 1,
+      "variant_only": 0
+    },
+    "no-memory": {
+      "correct": 115,
+      "accuracy": 95.83333333333333,
+      "mean_tool_calls": 4.066666666666666,
+      "full_only": 1,
+      "variant_only": 0
+    },
+    "no-clauses": {
+      "correct": 116,
+      "accuracy": 96.66666666666667,
+      "mean_tool_calls": 4.058333333333334,
+      "full_only": 0,
+      "variant_only": 0
+    },
+    "no-hints": {
+      "correct": 83,
+      "accuracy": 69.16666666666667,
+      "mean_tool_calls": 3.425,
+      "full_only": 34,
+      "variant_only": 1
+    },
+    "no-prior": {
+      "correct": 112,
+      "accuracy": 93.33333333333333,
+      "mean_tool_calls": 4.041666666666667,
+      "full_only": 4,
+      "variant_only": 0
+    },
+    "no-precision": {
+      "correct": 114,
+      "accuracy": 95.0,
+      "mean_tool_calls": 4.058333333333334,
+      "full_only": 2,
+      "variant_only": 0
+    },
+    "no-semantic": {
+      "correct": 112,
+      "accuracy": 93.33333333333333,
+      "mean_tool_calls": 4.1,
+      "full_only": 4,
+      "variant_only": 0
+    },
+    "no-rescue": {
+      "correct": 115,
+      "accuracy": 95.83333333333333,
+      "mean_tool_calls": 4.05,
+      "full_only": 1,
+      "variant_only": 0
+    },
+    "no-anchor": {
+      "correct": 116,
+      "accuracy": 96.66666666666667,
+      "mean_tool_calls": 4.091666666666667,
+      "full_only": 1,
+      "variant_only": 1
+    },
+    "no-cues": {
+      "correct": 115,
+      "accuracy": 95.83333333333333,
+      "mean_tool_calls": 4.05,
+      "full_only": 1,
+      "variant_only": 0
+    },
+    "no-domain": {
+      "correct": 116,
+      "accuracy": 96.66666666666667,
+      "mean_tool_calls": 4.058333333333334,
+      "full_only": 0,
+      "variant_only": 0
+    },
+    "hold-all-matches": {
+      "correct": 111,
+      "accuracy": 92.5,
+      "mean_tool_calls": 4.0,
+      "full_only": 5,
+      "variant_only": 0
+    },
+    "no-protection": {
+      "correct": 117,
+      "accuracy": 97.5,
+      "mean_tool_calls": 4.225,
+      "full_only": 0,
+      "variant_only": 1
+    },
+    "no-containment": {
+      "correct": 116,
+      "accuracy": 96.66666666666667,
+      "mean_tool_calls": 4.058333333333334,
+      "full_only": 0,
+      "variant_only": 0
+    },
+    "no-feedback-edits": {
+      "correct": 116,
+      "accuracy": 96.66666666666667,
+      "mean_tool_calls": 4.058333333333334,
+      "full_only": 0,
+      "variant_only": 0
+    },
+    "starter": {
+      "correct": 47,
+      "accuracy": 39.166666666666664,
+      "mean_tool_calls": 0.0,
+      "full_only": 69,
+      "variant_only": 0
+    }
+  }
+}

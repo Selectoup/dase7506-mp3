@@ -1,0 +1,30 @@
+{
+  "previous": "Revision 2",
+  "revised": "Revision 3",
+  "validation": {
+    "previous_correct": 107,
+    "revised_correct": 116,
+    "n": 120,
+    "both_pass": 107,
+    "revised_only": 9,
+    "previous_only": 0,
+    "both_fail": 4,
+    "previous_accuracy": 89.16666666666667,
+    "revised_accuracy": 96.66666666666667,
+    "previous_mean_calls": 4.008333333333334,
+    "revised_mean_calls": 4.058333333333334
+  },
+  "test": {
+    "previous_correct": 203,
+    "revised_correct": 204,
+    "n": 240,
+    "both_pass": 202,
+    "revised_only": 2,
+    "previous_only": 1,
+    "both_fail": 35,
+    "previous_accuracy": 84.58333333333333,
+    "revised_accuracy": 85.0,
+    "previous_mean_calls": 4.116666666666666,
+    "revised_mean_calls": 4.108333333333333
+  }
+}

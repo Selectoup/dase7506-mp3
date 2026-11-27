@@ -1,0 +1,7 @@
+{
+  "wall_s": 3.625,
+  "user_cpu_s": 6.425,
+  "system_cpu_s": 1.233,
+  "sampled_tree_rss_kib": 174308,
+  "sampled_tree_vms_kib": 1337144
+}

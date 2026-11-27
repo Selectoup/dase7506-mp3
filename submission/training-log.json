@@ -1,0 +1,18 @@
+{
+  "split": "train",
+  "tasks": 480,
+  "schemas": 118,
+  "training_rows_with_and_without_hints": 960,
+  "feature_count": 352,
+  "targets": 17,
+  "coefficient_count": 6001,
+  "epochs": 250,
+  "l2": 0.008,
+  "initial_step": 0.04,
+  "df_rule": "lexical features in >=4 training schemas",
+  "numpy": "2.3.5",
+  "precision": "float64; exported rounded to six decimals",
+  "train_jsonl_sha256": "562d6d54cbfac83829cf528a3b8ca5f101994c9fe5b1a502519beba328900f65",
+  "train_memory_sha256": "25dced1001defe1d96b87e67eb007a106a3b96ac57d0bd76988a0ee63ee563d2",
+  "weights_sha256": "2df52e2f1307fcac17db5daa1be65b9dcaf1af897907ab28928d6b24af8a7373"
+}
